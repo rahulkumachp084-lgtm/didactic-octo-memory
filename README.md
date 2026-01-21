@@ -141,8 +141,8 @@
       <div class="row justify-content-center">
         <div class="col-md-6">
           <p>📍 Address: Your City / Area</p>
-          <p>📞 Phone: 9XXXXXXXXX</p>
-          <p>📧 Email: yourname@email.com</p>
+          <p>📞 Phone: 9081063050/p>
+          <p>📧 Email: abhayshah@741.com</p>
           <p>📝 Free Site Visit & Quotation Available</p>
           <a href="tel:9XXXXXXXXX" class="btn btn-success">Call Now</a>
           <a href="mailto:yourname@email.com" class="btn btn-primary">Email Us</a>
